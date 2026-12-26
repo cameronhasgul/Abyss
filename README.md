@@ -34,6 +34,17 @@ flowchart LR
     S -- mission logs --> U[Mission Control<br/>3D replay in the browser]
 ```
 
+## Tech stack
+
+```mermaid
+flowchart LR
+    V[Vision<br/>PyTorch, DINOv2<br/>scikit-learn, Pillow] --> S
+    S[Simulator and planners<br/>Python, NumPy, SciPy] --> U[Mission Control<br/>JavaScript, Three.js]
+    S --> B[Benchmark charts<br/>Matplotlib]
+```
+
+Tested with pytest and GitHub Actions. The live version is hosted on Vercel.
+
 ## Results
 
 Every planner ran on the same 50 held-out oceans: **6,300 missions, all returned safely.**
